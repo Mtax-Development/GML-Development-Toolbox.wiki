@@ -1,0 +1,23 @@
+This page contains directory listing that can be added to a <code>.gitignore</code> file in the main folder of a git repository. If done so, <b>GML Development Toolbox</b> files that have been included in a GameMaker Studio 2 project will be ignored while creating new commits. The main file of the GameMaker Studio 2 project will still expect these files to exist among the project files when it is opened, so they should either already exist in there or be imported after opening it.
+
+<h3>.gitignore</h3>
+<pre>
+## GML Development Toolbox
+# Constructors
+scripts/UnitTest/
+
+# Scripts
+scripts/application_is_runner/
+scripts/approach/
+scripts/array_average/
+scripts/array_merge/
+scripts/bbox_render/
+scripts/difference/
+scripts/msg/
+scripts/out/
+scripts/string_split/
+scripts/test_execution_time/
+
+# Notes
+notes/test_execution_time__output/
+</pre>
